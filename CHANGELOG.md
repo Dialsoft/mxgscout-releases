@@ -1,5 +1,11 @@
 # MXG Scout - What's new
 
+User manual: [dialsoft.com/mxg-scout/manual](https://dialsoft.com/mxg-scout/manual/) · Explainer video: [dialsoft.com/mxg-scout](https://dialsoft.com/mxg-scout/#video)
+
+## November 14, 2026 - downloads
+- **New installer** (MXGScout-Setup.exe) alongside the portable MXGScout.exe: Start menu shortcuts for MXG Scout and its manual, a Desktop shortcut, "Open with" for .mxg files, and an uninstaller in Settings › Apps. Same program, version 3.0.0.
+- A full **user manual** (web and PDF) and a new narrated **explainer video**.
+
 
 ## 3.0.0 - November 7, 2026
 - **Refocused.** MXG Scout is back to doing one job really well: viewing MOBOTIX .MXG recordings and converting them to MP4 for YouTube. The live-camera features have been retired — MxControlCenter already does live viewing, and keeping MXG Scout focused makes it faster and easier to use.
