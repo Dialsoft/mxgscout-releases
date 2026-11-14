@@ -4,5 +4,10 @@
   "notes": "• MXG Scout is back to doing one job really well: viewing MOBOTIX .MXG recordings and converting them to MP4 for YouTube. The live-camera features have been retired — MxControlCenter already does live viewing, and keeping MXG Scout focused makes it faster and easier to use.\n• The ribbon is now three clean tabs: Home, Convert and Help.\n• Everything about watching and converting is unchanged — open, scrub, fast-forward/rewind, frame-step, trim, snapshot, full screen, sound, and one-click MP4.",
   "exe": "https://raw.githubusercontent.com/Dialsoft/mxgscout-releases/main/MXGScout.exe",
   "sha256": "dbdea54586d64e93837c1afda544d1941c75c114921626f2bb7f43b878f29219",
-  "size": 39138213
+  "size": 39138213,
+  "setup_url": "https://raw.githubusercontent.com/Dialsoft/mxgscout-releases/main/MXGScout-Setup.exe?v=3.0.0",
+  "setup_sha256": "79753ba056309018db47f5fc3c1f371b444e521facd09d910c62369143a3e693",
+  "setup_size": 39183513,
+  "page": "https://dialsoft.com/mxg-scout/",
+  "manual": "https://dialsoft.com/mxg-scout/manual/"
 }
